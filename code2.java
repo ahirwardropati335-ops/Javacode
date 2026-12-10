@@ -2,6 +2,7 @@ package Javacode;
 
 public class code2 {
     public static void main(String[] args) {
+        //this is a simple Java program that performs basic arithmetic operations
         int a = 5;
         int b = 10;
         int sum = a + b;
